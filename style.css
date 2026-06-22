@@ -1,0 +1,497 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f7f6f6;
+    color: #333;
+}
+
+header{
+    background:rgb(14, 78, 118);
+    color: white;
+    padding: 20px;
+    align-items:center;
+    display: flex;
+
+}
+header h1{
+    font-size:17px;
+    color:white;
+}
+
+nav{
+    margin-left:auto;
+}
+
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #c6a83e;
+}
+
+.hero{
+    text-align: center;
+    padding: 60px 20px;
+    background: url('https://cdn.wallpapersafari.com/19/32/09IDzL.jpg');
+    background-size: cover;
+    background-position:center;
+    color: white;
+   
+}
+.hero h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+
+
+
+.hero p{
+    width: 70%;
+    margin: auto;
+    margin-bottom: 22px;
+    line-height: 1.8;
+    text-align:center;
+}
+
+
+
+
+.btn{
+    display: inline-block;
+    padding: 12px 25px;
+    background: #357dc0;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+.btn:hover{
+    background: #c6a83e;
+}
+
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+
+.card{
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+
+.card:hover{
+    transform: translateY(-5px);
+    background-color: rgb(112, 120, 185);
+}
+
+
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+
+.card h3{
+    padding: 15px 15px 5px;
+}
+
+.card p{
+    padding: 0 15px 20px;
+}
+
+
+.page{
+    padding: 40px;
+}
+
+
+.tip-box{
+    background:  #5084bb;
+    border-left: 6px solid #0b4f7a;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    color:white;
+}
+
+
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+
+
+.places-section{
+    display: flex;
+    gap:25px;
+    padding: 40px;
+    justify-content: center;
+    align-items: flex-start;
+    width:100%;
+    height:100%;
+    background-size: cover;
+    background-color: #e6f2ff;
+}
+
+
+.right-column{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+.bottom-row{
+    display: flex;
+    gap: 25px;
+}
+
+
+.place-card{
+    position: relative;
+    overflow: hidden;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    cursor: pointer;
+    
+}
+
+.places-section {
+    background-color:linear-gradient(skyblue,rgb(116, 116, 30))
+
+}
+.place-card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.small{
+    width: 280px;
+    height: 300px;
+}
+
+
+.large{
+    width: 350px;
+    height: 630px;
+}
+
+
+.medium{
+    width: 500px;
+    height: 300px;
+}
+
+
+.overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+}
+
+
+.rating{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: white;
+    color: orange;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+.place-info{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+}
+
+
+.place-info h2{
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+
+.place-info p{
+    font-size: 22px;
+}
+
+
+.place-card:hover img{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+
+.gallery-item{
+    background: rgb(227, 221, 221);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+
+.gallery-item img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+.gallery-item p{
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.gallery-item:hover{
+    background-color: rgb(167, 201, 55);
+}
+
+
+.contact-page{
+    min-height: 100vh;
+   background:url('https://wallpapercave.com/wp/wp7763473.jpg');
+   background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+    padding: 40px 20px;
+}
+.contact-container{
+    width: 100%;
+    max-width: 750px;
+
+
+    padding: 40px;
+
+
+    border-radius: 20px;
+
+
+    background: rgba(255, 255, 255, 0.15);
+
+
+
+
+    border: 1px solid rgba(255,255,255,0.3);
+
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+
+
+    text-align: center;
+
+
+    color: white;
+}
+.contact-container h2{
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+
+.contact-container p{
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+}
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+
+
+    padding: 14px;
+
+
+    margin-bottom: 18px;
+
+
+    border: none;
+    outline: none;
+
+
+    border-radius: 10px;
+
+
+    font-size: 16px;
+
+
+    background: rgba(255,255,255,0.25);
+
+
+    color: white;
+}
+.contact-form input::placeholder,
+.contact-form textarea::placeholder{
+    color: #f1f1f1;
+}
+
+
+.contact-form textarea{
+    height: 120px;
+    resize: none;
+}
+
+
+.contact-form button{
+    padding: 14px;
+
+
+    border: none;
+
+
+    border-radius: 10px;
+
+
+    background: rgb(34, 106, 151);
+
+
+    color: white;
+
+
+    font-size: 17px;
+
+
+    cursor: pointer;
+
+
+    transition: 0.3s;
+}
+
+
+.contact-form button:hover{
+    background: #1d4f73;
+    transform: scale(1.02);
+}
+
+
+.contact-info{
+    margin-top: 25px;
+}
+
+
+
+
+.social-links{
+    margin-top: 15px;
+}
+
+
+.social-links a{
+    color: white;
+
+
+    text-decoration: none;
+
+
+    margin: 0 10px;
+
+
+    font-size: 18px;
+
+
+    transition: 0.3s;
+}
+
+
+.social-links a:hover{
+    color: #9fd3ff;
+}
+
+
+
+
+footer{
+    background:rgb(14, 78, 118);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+
+
+@media(max-width:768px){
+
+
+
+
+    .hero h2{
+        font-size: 28px;
+    }
+
+
+
+
+    .hero p{
+        width: 100%;
+    }
+
+
+
+
+    nav a{
+        display: block;
+        margin: 10px 0;
+    }
+}
+
+
